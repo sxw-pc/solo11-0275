@@ -1,0 +1,13 @@
+[
+  {
+    "event_id": "e1",
+    "op": "exempt",
+    "id": "e1",
+    "consumer": "c1",
+    "uid": "uid1",
+    "old_version": "v1",
+    "starts": 40,
+    "ends": 60,
+    "actor": "admin"
+  }
+]

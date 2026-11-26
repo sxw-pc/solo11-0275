@@ -1,0 +1,19 @@
+[
+  {
+    "event_id": "c1",
+    "op": "register",
+    "id": "c1",
+    "uid": "uid1",
+    "service": "metrics"
+  },
+  {
+    "event_id": "cl1",
+    "op": "claim",
+    "id": "cl1",
+    "consumer": "c1",
+    "uid": "uid1",
+    "version": "v2",
+    "generation": 1,
+    "at": 20
+  }
+]

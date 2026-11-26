@@ -1,0 +1,10 @@
+[
+  {
+    "event_id": "hf2",
+    "op": "health",
+    "id": "hf2",
+    "version": "v2",
+    "at": 50,
+    "status": "failed"
+  }
+]

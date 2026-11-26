@@ -1,0 +1,27 @@
+[
+  {
+    "event_id": "u1",
+    "op": "usage",
+    "id": "u1",
+    "consumer": "c1",
+    "uid": "uid1",
+    "version": "v1",
+    "at": 20
+  },
+  {
+    "event_id": "p1",
+    "op": "plan",
+    "id": "p1",
+    "old_version": "v1",
+    "new_version": "v2",
+    "through": 30
+  },
+  {
+    "event_id": "co1",
+    "op": "cutover",
+    "id": "co1",
+    "plan": "p1",
+    "at": 35,
+    "result": "success"
+  }
+]

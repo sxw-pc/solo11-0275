@@ -1,0 +1,34 @@
+[
+  {
+    "event_id": "v1",
+    "op": "version",
+    "id": "v1",
+    "service": "metrics",
+    "version": 1,
+    "replaces": null
+  },
+  {
+    "event_id": "v2",
+    "op": "version",
+    "id": "v2",
+    "service": "metrics",
+    "version": 2,
+    "replaces": "v1"
+  },
+  {
+    "event_id": "h2",
+    "op": "health",
+    "id": "h2",
+    "version": "v2",
+    "at": 10,
+    "status": "healthy"
+  },
+  {
+    "event_id": "pub2",
+    "op": "publish",
+    "id": "pub2",
+    "version": "v2",
+    "starts": 15,
+    "ends": 100
+  }
+]
