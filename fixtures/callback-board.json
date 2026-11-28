@@ -1,0 +1,10 @@
+{
+  "horizon":10, "depth":3, "receivers":["A","B"],
+  "jobs":{
+    "a":{"ready":5,"expires":8,"value":41},"b":{"ready":5,"expires":7,"value":17},
+    "c":{"ready":5,"expires":6,"value":86},"d":{"ready":1,"expires":5,"value":32},
+    "e":{"ready":3,"expires":6,"value":58}
+  },
+  "authorizations":{"direct":{"a":["A"],"b":["B"],"c":["B"],"d":["B"],"e":["B"]},
+                    "relay":{"a":["A"],"b":["B"],"c":["B"],"d":["R"],"e":["B"]}}
+}
