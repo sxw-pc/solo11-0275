@@ -1,0 +1,17 @@
+{
+ "board":{"version":"v2","at":35,"slots":{
+   "s0":{"holder":"old-a","epoch":2,"feed":"east"},
+   "s1":{"holder":"old-b","epoch":5,"feed":"east"},
+   "s2":{"holder":"old-c","epoch":7,"feed":"west"}
+ }},
+ "requests":[
+   {"id":"m","op":"mark"},
+   {"id":"cx","op":"claim","name":"x","slots":["s0","s1","s2"]},
+   {"id":"cy","op":"claim","name":"y","slots":["s1","s2"]},
+   {"id":"ra","op":"release","holder":"old-a","epoch":2},
+   {"id":"rb","op":"release","holder":"old-b","epoch":5},
+   {"id":"rc","op":"release","holder":"old-c","epoch":7}
+ ],
+ "atomic_feed_groups":[["x","y"]],
+ "hand_filled":[["cx","ra"],["cy","rc"]]
+}
